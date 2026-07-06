@@ -32,6 +32,18 @@ tool. All transfers are completed on the provider's own licensed platform.
 
 ---
 
+## 📸 Screenshots
+
+| Dashboard (light) | Dashboard (dark) |
+|:---:|:---:|
+| ![Dashboard in light mode](docs/screenshots/dashboard-light.png) | ![Dashboard in dark mode](docs/screenshots/dashboard-dark.png) |
+
+| French interface | Help panel (FAQ) |
+|:---:|:---:|
+| ![Dashboard in French](docs/screenshots/dashboard-french.png) | ![How can I help panel](docs/screenshots/help-panel.png) |
+
+---
+
 ## ✨ Features
 
 ### Core
